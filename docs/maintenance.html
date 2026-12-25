@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080b12">
+<title>UstaCar | در حال تعمیر</title>
+<style>
+  :root{
+    --bg:#070a10;
+    --bg2:#0c121d;
+    --card:rgba(15, 22, 35, .72);
+    --line:rgba(255,255,255,.09);
+    --amber:#ff9d2e;
+    --amber2:#ffc45c;
+    --red:#ff5a3c;
+    --text:#f6f7fb;
+    --muted:#98a2b8;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:"Vazirmatn","IRANSans","Segoe UI",Tahoma,sans-serif;
+    overflow-x:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:100svh;
+    padding:24px 18px;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+      radial-gradient(700px 420px at 78% 10%, rgba(255,157,46,.18), transparent 65%),
+      radial-gradient(620px 400px at 10% 88%, rgba(255,90,60,.12), transparent 65%),
+      linear-gradient(180deg, #070a10 0%, #0b111b 50%, #070a10 100%);
+    z-index:-3;
+  }
+  body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size:44px 44px;
+    mask-image:linear-gradient(to bottom, rgba(0,0,0,.8), rgba(0,0,0,.15));
+    z-index:-2;
+  }
+
+  .road{
+    position:fixed;
+    right:0; left:0; bottom:0;
+    height:190px;
+    z-index:-1;
+    overflow:hidden;
+    opacity:.85;
+    transform:skewY(-4deg) translateY(42px);
+    transform-origin:bottom;
+    background:linear-gradient(180deg, rgba(18,25,38,0) 0%, #0e1522 35%, #080c14 100%);
+  }
+  .road .lane{
+    position:absolute;
+    bottom:56px; left:-20%;
+    width:140%;
+    height:5px;
+    background:repeating-linear-gradient(90deg, rgba(255,166,55,.9) 0 42px, transparent 42px 90px);
+    filter:drop-shadow(0 0 8px rgba(255,157,46,.7));
+    animation:lane 1.15s linear infinite;
+  }
+  @keyframes lane{to{transform:translateX(-90px)}}
+
+  .side-blob{
+    position:fixed;
+    border-radius:999px;
+    filter:blur(80px);
+    pointer-events:none;
+    z-index:-2;
+  }
+  .blob-a{width:280px;height:280px;background:rgba(255,157,46,.18);top:-90px;right:-70px;animation:float 7s ease-in-out infinite}
+  .blob-b{width:260px;height:260px;background:rgba(255,80,55,.11);bottom:40px;left:-90px;animation:float 9s ease-in-out infinite reverse}
+  @keyframes float{50%{transform:translateY(16px)}}
+
+  .wrap{
+    width:min(680px, 100%);
+    position:relative;
+  }
+
+  .card{
+    position:relative;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:28px;
+    padding:34px 26px 28px;
+    text-align:center;
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:
+      0 30px 80px rgba(0,0,0,.55),
+      inset 0 1px 0 rgba(255,255,255,.06);
+    overflow:hidden;
+  }
+  .card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:inherit;
+    padding:1px;
+    background:linear-gradient(140deg, rgba(255,177,71,.55), transparent 28%, transparent 70%, rgba(255,90,60,.35));
+    -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite:xor;
+    mask-composite:exclude;
+    pointer-events:none;
+  }
+  .card::after{
+    content:"";
+    position:absolute;
+    top:-45%; left:-60%;
+    width:55%; height:190%;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.055), transparent);
+    transform:rotate(22deg);
+    animation:shine 5.8s ease-in-out infinite;
+    pointer-events:none;
+  }
+  @keyframes shine{0%,55%{transform:translateX(0) rotate(22deg); opacity:0} 65%{opacity:1} 100%{transform:translateX(380%) rotate(22deg); opacity:0}}
+
+  .brand{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding:7px 13px 7px 15px;
+    border-radius:999px;
+    border:1px solid rgba(255,170,60,.26);
+    background:rgba(255,157,46,.08);
+    font-size:12.5px;
+    letter-spacing:.4px;
+    color:#ffd39d;
+    margin-bottom:18px;
+  }
+  .brand .dot{
+    width:8px;height:8px;border-radius:50%;
+    background:var(--amber);
+    box-shadow:0 0 0 4px rgba(255,157,46,.14), 0 0 14px rgba(255,157,46,.9);
+    animation:pulse 1.6s ease-in-out infinite;
+  }
+  @keyframes pulse{50%{box-shadow:0 0 0 7px rgba(255,157,46,0), 0 0 20px rgba(255,157,46,.9)}}
+
+  .hero{
+    position:relative;
+    width:190px;
+    height:150px;
+    margin:0 auto 10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .hero .glow{
+    position:absolute;
+    width:145px;height:145px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(255,157,46,.28), rgba(255,157,46,0) 68%);
+    filter:blur(4px);
+  }
+  .gear{
+    position:absolute;
+    color:rgba(255,183,83,.9);
+    opacity:.9;
+  }
+  .gear.g1{
+    width:66px;height:66px;
+    top:6px; right:18px;
+    animation:spin 8s linear infinite;
+    filter:drop-shadow(0 0 12px rgba(255,157,46,.34));
+  }
+  .gear.g2{
+    width:40px;height:40px;
+    bottom:12px; left:16px;
+    color:rgba(255,255,255,.22);
+    animation:spin 6s linear infinite reverse;
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .car{
+    position:relative;
+    width:158px;
+    filter:drop-shadow(0 16px 22px rgba(0,0,0,.45));
+    animation:bounce 2.6s ease-in-out infinite;
+  }
+  @keyframes bounce{50%{transform:translateY(-5px)}}
+
+  h1{
+    margin:4px 0 10px;
+    font-size:clamp(27px, 6vw, 38px);
+    line-height:1.35;
+    font-weight:900;
+    letter-spacing:-.5px;
+    background:linear-gradient(180deg, #fff 10%, #ffd08a 60%, #ff9d2e 105%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    text-shadow:0 0 34px rgba(255,157,46,.15);
+  }
+  .sub{
+    color:#c3cada;
+    font-size:15px;
+    line-height:2;
+    margin:0 auto 20px;
+    max-width:460px;
+  }
+  .sub b{color:#ffd08a;font-weight:700}
+
+  .progress{
+    width:min(380px,100%);
+    margin:0 auto 9px;
+    padding:4px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.08);
+    background:rgba(0,0,0,.22);
+  }
+  .bar{
+    height:10px;
+    border-radius:999px;
+    overflow:hidden;
+    background:rgba(255,255,255,.07);
+    position:relative;
+  }
+  .bar::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    width:45%;
+    border-radius:inherit;
+    background:linear-gradient(90deg, #ff7a2f, #ffc45c, #ff7a2f);
+    box-shadow:0 0 18px rgba(255,157,46,.55);
+    animation:load 2.2s ease-in-out infinite alternate;
+  }
+  @keyframes load{from{transform:translateX(125%)} to{transform:translateX(-20%)}}
+  .progress-label{
+    font-size:12px;
+    color:#8993a8;
+    margin-bottom:22px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+  }
+  .spinner{
+    width:12px;height:12px;border-radius:50%;
+    border:2px solid rgba(255,157,46,.25);
+    border-top-color:var(--amber);
+    animation:spin .8s linear infinite;
+  }
+
+  .note{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    padding-top:18px;
+    border-top:1px solid rgba(255,255,255,.07);
+    color:#8d97ab;
+    font-size:12.5px;
+  }
+  .note .tag{
+    direction:ltr;
+    unicode-bidi:isolate;
+    color:#ffcd88;
+    background:rgba(255,157,46,.08);
+    border:1px solid rgba(255,157,46,.2);
+    padding:5px 10px;
+    border-radius:9px;
+    text-decoration:none;
+    font-weight:600;
+  }
+  .strips{
+    display:flex;
+    gap:5px;
+    justify-content:center;
+    margin-bottom:22px;
+  }
+  .strips i{
+    width:22px;height:5px;border-radius:2px;
+    background:rgba(255,255,255,.08);
+    transform:skewX(-28deg);
+  }
+  .strips i:nth-child(2){background:rgba(255,157,46,.88);box-shadow:0 0 10px rgba(255,157,46,.55)}
+  .strips i:nth-child(3){background:rgba(255,255,255,.14)}
+
+  .footer{
+    margin-top:14px;
+    color:#667188;
+    font-size:11.5px;
+    letter-spacing:.2px;
+  }
+
+  @media (max-width:420px){
+    .card{padding:28px 18px 24px;border-radius:24px}
+    .hero{width:165px;height:132px}
+    .car{width:138px}
+    .gear.g1{width:56px;height:56px;right:10px}
+    .gear.g2{width:34px;height:34px;left:8px}
+    .sub{font-size:14px;line-height:1.95}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important}
+  }
+</style>
+</head>
+<body>
+  <div class="side-blob blob-a"></div>
+  <div class="side-blob blob-b"></div>
+  <div class="road" aria-hidden="true">
+    <div class="lane"></div>
+  </div>
+
+  <main class="wrap">
+    <section class="card" aria-labelledby="title">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>UstaCar</span>
+        <span style="color:#8f98ab">| گاراژ مرکزی</span>
+      </div>
+
+      <div class="hero" aria-hidden="true">
+        <div class="glow"></div>
+        <svg class="gear g1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/>
+          <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-2.83 2.83-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1.03 1.56V21h-4v-.09A1.7 1.7 0 0 0 8.94 19.35a1.7 1.7 0 0 0-1.88.34l-.06.06-2.83-2.83.06-.06A1.7 1.7 0 0 0 4.57 15a1.7 1.7 0 0 0-1.56-1.03H3v-4h.09A1.7 1.7 0 0 0 4.65 8.94a1.7 1.7 0 0 0-.34-1.88l-.06-.06L7.08 4.17l.06.06a1.7 1.7 0 0 0 1.88.34A1.7 1.7 0 0 0 10.05 3V3h4v.09a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.88-.34l.06-.06 2.83 2.83-.06.06a1.7 1.7 0 0 0-.34 1.88A1.7 1.7 0 0 0 21 10.05V10h.09v4H21a1.7 1.7 0 0 0-1.6 1Z"/>
+        </svg>
+        <svg class="gear g2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/>
+          <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-2.83 2.83-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1.03 1.56V21h-4v-.09A1.7 1.7 0 0 0 8.94 19.35a1.7 1.7 0 0 0-1.88.34l-.06.06-2.83-2.83.06-.06A1.7 1.7 0 0 0 4.57 15a1.7 1.7 0 0 0-1.56-1.03H3v-4h.09A1.7 1.7 0 0 0 4.65 8.94a1.7 1.7 0 0 0-.34-1.88l-.06-.06L7.08 4.17l.06.06a1.7 1.7 0 0 0 1.88.34A1.7 1.7 0 0 0 10.05 3V3h4v.09a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.88-.34l.06-.06 2.83 2.83-.06.06a1.7 1.7 0 0 0-.34 1.88A1.7 1.7 0 0 0 21 10.05V10h.09v4H21a1.7 1.7 0 0 0-1.6 1Z"/>
+        </svg>
+        <svg class="car" viewBox="0 0 240 110" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="body" x1="20" y1="30" x2="220" y2="95" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#ffb44c"/>
+              <stop offset=".55" stop-color="#ff7a2f"/>
+              <stop offset="1" stop-color="#d43a24"/>
+            </linearGradient>
+            <linearGradient id="glass" x1="70" y1="25" x2="160" y2="62" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#dff4ff" stop-opacity=".95"/>
+              <stop offset="1" stop-color="#6d8bab" stop-opacity=".65"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="124" cy="99" rx="92" ry="7" fill="#000" opacity=".38"/>
+          <path d="M27 80c-5-2-9-7-8-13l4-16c2-9 10-14 20-15l28-4 22-19c6-5 14-7 22-7h38c10 0 18 3 26 9l23 18 26 6c8 2 13 7 15 15l3 12c1 8-4 13-13 13H27Z" fill="url(#body)"/>
+          <path d="M73 53l18-15c3-2 7-4 12-4h33c7 0 12 2 17 6l16 13H73Z" fill="url(#glass)"/>
+          <path d="M111 35v18h52l-17-14c-4-3-8-4-13-4h-22Z" fill="#152235" opacity=".38"/>
+          <path d="M32 63c8 4 20 5 30 4l12-14-26 4c-6 1-11 3-16 6Z" fill="#fff" opacity=".18"/>
+          <path d="M170 71h54l-4-6c-3-4-8-6-14-7l-26-4-10 17Z" fill="#7a1c12" opacity=".38"/>
+          <rect x="24" y="67" width="190" height="7" rx="3.5" fill="#080d15" opacity=".65"/>
+          <path d="M28 76h184" stroke="#ffdda6" stroke-opacity=".28" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="70" cy="84" r="18" fill="#0a0e15"/>
+          <circle cx="70" cy="84" r="13" fill="#1b2330"/>
+          <circle cx="70" cy="84" r="6" fill="#ffb44c"/>
+          <circle cx="174" cy="84" r="18" fill="#0a0e15"/>
+          <circle cx="174" cy="84" r="13" fill="#1b2330"/>
+          <circle cx="174" cy="84" r="6" fill="#ffb44c"/>
+          <circle cx="39" cy="63" r="4.5" fill="#fff6d8"/>
+          <circle cx="39" cy="63" r="10" fill="#fff" opacity=".12"/>
+          <path d="M213 60h10c3 0 5 1 5 4v5h-15v-9Z" fill="#ffdd99" opacity=".7"/>
+        </svg>
+      </div>
+
+      <h1 id="title">بازی در حال تعمیر است</h1>
+      <p class="sub">
+        گاراژ UstaCar در حال بازسازی و تعمیره. <b>به‌زودی با یه نسخه بهتر برمی‌گردیم.</b><br>
+        ممنون که کنارمون هستید و صبر می‌کنید.
+      </p>
+
+      <div class="strips" aria-hidden="true"><i></i><i></i><i></i></div>
+
+      <div class="progress" aria-label="در حال تعمیر">
+        <div class="bar"></div>
+      </div>
+      <div class="progress-label">
+        <span class="spinner" aria-hidden="true"></span>
+        <span>در حال بررسی و تعمیر سرور</span>
+      </div>
+
+      <div class="note">
+        <span>اطلاع‌رسانی در کانال تلگرام:</span>
+        <span class="tag" dir="ltr">@Rift_ModGP</span>
+      </div>
+    </section>
+    <div class="footer">UstaCar · ساخته‌شده برای راننده‌های واقعی</div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light only" />
+    <meta name="supported-color-schemes" content="light only" />
+    <meta name="darkreader-lock" />
+    <meta name="theme-color" content="#7e1c1c" />
+    <link rel="icon" type="image/png" href="/icon-512.png" />
+    <link rel="apple-touch-icon" href="/icon-512.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>اوستاکار — UstaCar</title>
+    <meta
+      name="description"
+      content="اوستاکار (UstaCar) — بازی آنلاین خریدوفروش، بازسازی، تیونینگ، ماجراجویی و مسابقات دِرگ خودرو در وب و اندروید."
+    />
+    <meta property="og:title" content="اوستاکار — UstaCar" />
+    <meta
+      property="og:description"
+      content="اوستاکار (UstaCar) — بازی آنلاین خریدوفروش، بازسازی، تیونینگ، ماجراجویی و مسابقات دِرگ خودرو در وب و اندروید."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    
+    
+    
+    <link rel="stylesheet" href="/offline/fonts.css" />
+    <script src="/server-config.js"></script>
+    <script src="/offline/offline-server.js?v=14"></script>
+    <script type="module" crossorigin src="/assets/index-De20SOXN.js?v=9"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-yTPOmcq7.css?v=3">
+
+    <style id="uc-splash-style">
+      #ustacar-splash{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;overflow:hidden;direction:rtl;font-family:Vazirmatn,system-ui,-apple-system,sans-serif;color:#fff7ea;transition:opacity .45s ease,visibility .45s ease;isolation:isolate;}
+      #ustacar-splash.uc-hide{opacity:0;visibility:hidden;pointer-events:none;}
+      #ustacar-splash *{box-sizing:border-box;}
+      #ustacar-splash .uc-bg{position:absolute;inset:0;background:
+        radial-gradient(900px 520px at 50% -10%,rgba(240,180,90,.30),transparent 65%),
+        radial-gradient(700px 480px at 85% 110%,rgba(180,35,45,.55),transparent 70%),
+        radial-gradient(600px 420px at 8% 95%,rgba(255,190,90,.12),transparent 70%),
+        linear-gradient(160deg,#32060c 0%,#5e1019 45%,#7e1c1c 68%,#3a070d 100%);}
+      #ustacar-splash .uc-bg:before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 28px);transform:rotate(0.001deg);}
+      #ustacar-splash .uc-bg:after{content:"";position:absolute;left:50%;top:50%;width:640px;height:640px;margin:-320px 0 0 -320px;border-radius:50%;border:1px solid rgba(255,220,160,.10);box-shadow:0 0 0 70px rgba(255,220,160,.035),0 0 0 150px rgba(255,220,160,.022);}
+      #ustacar-splash .uc-content{position:relative;z-index:2;width:min(92vw,430px);display:flex;flex-direction:column;align-items:center;text-align:center;padding:22px 0 10px;}
+      #ustacar-splash .uc-logo{display:flex;align-items:center;gap:14px;margin-bottom:34px;}
+      #ustacar-splash .uc-logo-icon{width:64px;height:64px;border-radius:20px;animation:ucGlow 2.4s ease-in-out infinite;background:linear-gradient(145deg,#fff4dc,#f0b04a);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.8);}
+      #ustacar-splash .uc-logo-icon svg{width:36px;height:36px;}
+      #ustacar-splash .uc-title{font-size:27px;font-weight:900;line-height:1.1;letter-spacing:-.3px;color:#fff7ea;text-shadow:0 2px 14px rgba(0,0,0,.3);}
+      #ustacar-splash .uc-sub{font-size:11px;font-weight:700;letter-spacing:2.2px;color:#f3c16f;margin-top:3px;direction:ltr;font-family:Vazirmatn,system-ui,sans-serif;}
+      #ustacar-splash .uc-stage{position:relative;width:100%;height:170px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:6px;overflow:hidden;}
+      #ustacar-splash .uc-glow{position:absolute;left:50%;bottom:26px;width:290px;height:70px;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(243,193,111,.32),transparent 68%);filter:blur(6px);}
+      #ustacar-splash .uc-car-wrap{position:relative;z-index:2;width:340px;animation:ucBob 2.4s ease-in-out infinite;margin-bottom:20px;}
+      #ustacar-splash .uc-car{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 14px rgba(0,0,0,.35));}
+      #ustacar-splash .uc-wheel{transform-box:fill-box;transform-origin:center;animation:ucSpin .8s linear infinite;}
+      #ustacar-splash .uc-speed{position:absolute;right:-34px;height:3px;border-radius:4px;background:linear-gradient(90deg,transparent,#f3c16f);opacity:.65;animation:ucSpeed 1.2s ease-in-out infinite;}
+      #ustacar-splash .uc-speed.s1{top:66px;width:34px;}
+      #ustacar-splash .uc-speed.s2{top:82px;width:22px;animation-delay:.25s;}
+      #ustacar-splash .uc-road{position:absolute;left:0;right:0;bottom:0;height:18px;background:linear-gradient(180deg,rgba(20,4,6,.06),rgba(20,4,6,.5));border-top:1px solid rgba(255,225,180,.16);overflow:hidden;}
+      #ustacar-splash .uc-road:after{content:"";position:absolute;top:8px;left:0;right:0;height:3px;background:repeating-linear-gradient(90deg,rgba(255,220,160,.62) 0 26px,transparent 26px 54px);animation:ucRoad .55s linear infinite;}
+      #ustacar-splash .uc-loading{display:flex;flex-direction:column;align-items:center;gap:11px;width:100%;}
+      #ustacar-splash .uc-status{font-size:14px;font-weight:600;color:#ffe4bd;letter-spacing:.1px;}
+      #ustacar-splash .uc-bar{width:min(72vw,260px);height:7px;border-radius:99px;background:rgba(255,255,255,.13);overflow:hidden;box-shadow:inset 0 1px 2px rgba(0,0,0,.3);}
+      #ustacar-splash .uc-bar-fill{width:45%;height:100%;border-radius:99px;background:linear-gradient(90deg,#f0b04a,#fff0c9,#f0b04a);background-size:200% 100%;animation:ucBar 1.35s ease-in-out infinite,ucShine 1.6s linear infinite;}
+      #ustacar-splash .uc-dots{display:flex;gap:6px;margin-top:2px;}
+      #ustacar-splash .uc-dots span{width:6px;height:6px;border-radius:50%;background:#f3c16f;opacity:.35;animation:ucDot 1.1s ease-in-out infinite;}
+      #ustacar-splash .uc-dots span:nth-child(2){animation-delay:.18s;}
+      #ustacar-splash .uc-dots span:nth-child(3){animation-delay:.36s;}
+      #ustacar-splash .uc-offline{display:none;flex-direction:column;align-items:center;text-align:center;padding:4px 12px 10px;animation:ucFade .3s ease;}
+      #ustacar-splash.offline .uc-stage,#ustacar-splash.offline .uc-loading{display:none;}
+      #ustacar-splash.offline .uc-offline{display:flex;}
+      #ustacar-splash .uc-wifi{width:88px;height:88px;border-radius:50%;background:rgba(255,255,255,.09);border:1px solid rgba(255,225,180,.24);display:flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:0 12px 30px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.12);animation:ucWifi 2.2s ease-in-out infinite;}
+      #ustacar-splash .uc-wifi svg{width:46px;height:46px;}
+      #ustacar-splash .uc-off-title{font-size:23px;font-weight:900;color:#fff7ea;margin-bottom:7px;}
+      #ustacar-splash .uc-off-sub{font-size:13px;color:#f3d3aa;line-height:1.9;margin-bottom:20px;max-width:310px;}
+      #ustacar-splash .uc-retry{display:flex;align-items:center;justify-content:center;gap:9px;min-width:190px;padding:13px 26px;border:0;border-radius:15px;background:linear-gradient(145deg,#fff4dc,#f0b04a);color:#4a1008;font-family:inherit;font-size:16px;font-weight:900;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.75);transition:transform .15s ease,filter .15s ease;}
+      #ustacar-splash .uc-retry:active{transform:scale(.96);}
+      #ustacar-splash .uc-retry svg{width:19px;height:19px;}
+      #ustacar-splash .uc-retry.busy svg{animation:ucSpin .8s linear infinite;}
+      #ustacar-splash .uc-retry.busy{filter:saturate(.85);pointer-events:none;}
+      #ustacar-splash .uc-foot{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:11px;color:rgba(255,225,180,.55);z-index:2;}
+      @keyframes ucGlow{0%,100%{box-shadow:0 10px 26px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.8),0 0 0 0 rgba(243,193,111,.28)}50%{box-shadow:0 10px 26px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.8),0 0 0 14px rgba(243,193,111,0)}}
+      @keyframes ucSpin{to{transform:rotate(360deg)}}
+      @keyframes ucSpeed{0%,100%{opacity:.15;transform:translateX(10px)}50%{opacity:.75;transform:translateX(-8px)}}
+      @keyframes ucRoad{to{transform:translateX(-54px)}}
+      @keyframes ucBar{0%{margin-left:-38%}50%{margin-left:93%}100%{margin-left:-38%}}
+      @keyframes ucShine{to{background-position:-200% 0}}
+      @keyframes ucDot{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+      @keyframes ucFade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+      @keyframes ucWifi{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+      @media (max-height:620px){#ustacar-splash .uc-logo{margin-bottom:20px}#ustacar-splash .uc-foot{bottom:8px}}
+    </style>
+  </head>
+  <body class="bg-[#faf6f0] text-[#26201b] antialiased selection:bg-[#a62626]/20">
+
+    <div id="ustacar-splash">
+      <div class="uc-bg"></div>
+      <div class="uc-content">
+        <div class="uc-logo">
+          <div class="uc-logo-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3.5 13.5l1.6-4.6A2.5 2.5 0 017.45 7.3h7.1a2.5 2.5 0 012.35 1.6l1.6 4.6" stroke="#7e1c1c" stroke-width="2.1" stroke-linecap="round"/><path d="M3 14.2c0-1 .8-1.8 1.8-1.8h14.4c1 0 1.8.8 1.8 1.8v2.6c0 .6-.5 1.1-1.1 1.1h-1.2" stroke="#7e1c1c" stroke-width="2.1" stroke-linecap="round"/><circle cx="7.4" cy="17.7" r="1.9" fill="#7e1c1c"/><circle cx="16.6" cy="17.7" r="1.9" fill="#7e1c1c"/><path d="M5.2 15.7h2.4M16.4 15.7h2.4" stroke="#7e1c1c" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <div class="uc-title">اوستاکار</div>
+            <div class="uc-sub">USTACAR</div>
+          </div>
+        </div>
+        <div class="uc-loading">
+          <div class="uc-status">در حال آماده‌سازی گاراژ...</div>
+          <div class="uc-bar"><div class="uc-bar-fill"></div></div>
+          <div class="uc-dots"><span></span><span></span><span></span></div>
+        </div>
+        <div class="uc-offline">
+          <div class="uc-wifi">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3.5 9.5C6 7.3 9 6 12 6c1.1 0 2.2.2 3.2.5M20.5 9.5c-.9-.8-1.9-1.5-3-2" stroke="#f3c16f" stroke-width="2" stroke-linecap="round"/><path d="M6.5 12.7C8 11.3 10 10.5 12 10.5c.8 0 1.6.1 2.3.4M17.5 12.7c-.5-.5-1.1-.9-1.8-1.2" stroke="#f3c16f" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.7" fill="#f3c16f"/><path d="M4 4l16 16" stroke="#ffd9a0" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="uc-off-title">اینترنت شما قطع هست</div>
+          <div class="uc-off-sub">اتصال اینترنتت رو بررسی کن و دوباره تلاش کن تا وارد گاراژ بشی.</div>
+          <button type="button" id="uc-retry" class="uc-retry">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M20 12a8 8 0 10-2.7 6" stroke="#4a1008" stroke-width="2.4" stroke-linecap="round"/><path d="M20 5v5h-5" stroke="#4a1008" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>تلاش مجدد</span>
+          </button>
+        </div>
+      </div>
+      <div class="uc-foot">بازی آنلاین خودرو · Rift Mod</div>
+    </div>
+    <div id="root"></div>
+    <script>
+    (function(){
+      var splash=document.getElementById('ustacar-splash');
+      if(!splash) return;
+      var root=document.getElementById('root');
+      var started=Date.now(), booted=false, checking=false;
+      var retry=document.getElementById('uc-retry');
+      var retryLabel=retry?retry.querySelector('span'):null;
+      function hideSplash(){
+        if(!splash||booted) return;
+        if(navigator.onLine===false||splash.classList.contains('offline')) return;
+        booted=true;
+        var wait=Math.max(0,900-(Date.now()-started));
+        setTimeout(function(){ splash.classList.add('uc-hide'); setTimeout(function(){ if(splash&&splash.parentNode) splash.parentNode.removeChild(splash); },520); },wait);
+      }
+      if(root&&root.children.length>0){ hideSplash(); }
+      else if(root){
+        var obs=new MutationObserver(function(){
+          if(root.children.length>0&&!booted){ obs.disconnect(); hideSplash(); }
+        });
+        obs.observe(root,{childList:true});
+      }
+      function setOffline(){
+        if(booted||!splash) return;
+        splash.classList.add('offline');
+        if(retry){ retry.classList.remove('busy'); if(retryLabel) retryLabel.textContent='تلاش مجدد'; }
+      }
+      function checkConnection(manual){
+        if(booted||!splash||checking) return;
+        if(navigator.onLine===false){ setOffline(); return; }
+        checking=true;
+        if(manual&&retry){ retry.classList.add('busy'); if(retryLabel) retryLabel.textContent='در حال بررسی...'; }
+        var done=false;
+        var ctrl=null;
+        try{ ctrl=new AbortController(); }catch(e){}
+        var timer=setTimeout(function(){ if(done) return; done=true; try{ if(ctrl) ctrl.abort(); }catch(e){} checking=false; setOffline(); }, manual?6000:5000);
+        fetch('/healthz',{cache:'no-store',signal:ctrl?ctrl.signal:undefined})
+          .then(function(r){ if(done) return; done=true; clearTimeout(timer); checking=false; if(r&&r.ok){ if(manual){ location.reload(); } else if(splash){ splash.classList.remove('offline'); if(root&&root.children.length>0) hideSplash(); } } else { setOffline(); } })
+          .catch(function(){ if(done) return; done=true; clearTimeout(timer); checking=false; setOffline(); });
+      }
+      if(retry){
+        retry.addEventListener('click',function(){ checkConnection(true); });
+      }
+      window.addEventListener('offline',function(){ if(!booted) setOffline(); });
+      window.addEventListener('online',function(){ if(!booted) setTimeout(function(){ checkConnection(false); },350); });
+      if(navigator.onLine===false){ setOffline(); } else { setTimeout(function(){ if(!booted) checkConnection(false); },1200); }
+      setTimeout(function(){ if(!booted&&!splash.classList.contains('offline')) setOffline(); },15000);
+      window.__ucSplashHide=hideSplash;
+    })();
+    </script>
+
+
+
+    <script>
+    (function () {
+      var CASH = 999999999999999, COINS = 999999999999999;
+      var fmt = function (n) { return Number(n).toLocaleString('fa-IR'); };
+      var shown = false, busy = false, checking = false, hiddenThisSession = false;
+      function token() { try { return localStorage.getItem('divarcar_jwt_v1'); } catch (e) { return null; } }
+      function showModal() {
+        if (shown) return;
+        shown = true;
+        var ov = document.createElement('div');
+        ov.id = 'welcome-gift-overlay';
+        ov.style.cssText = 'position:fixed;inset:0;z-index:999999;display:flex;align-items:center;justify-content:center;background:rgba(20,10,10,.62);padding:18px;direction:rtl;font-family:Vazirmatn,system-ui,sans-serif;';
+        ov.innerHTML = '<div style="width:min(94vw,380px);background:#fffaf2;border:2px solid #e2b04a;border-radius:22px;padding:22px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.35);">' +
+          '<div style="font-size:44px;line-height:1;margin-bottom:8px;">🎁</div>' +
+          '<h2 style="margin:0 0 6px;color:#7e1c1c;font-size:21px;">هدیه خوش‌آمدگویی</h2>' +
+          '<p style="margin:0 0 16px;color:#5b4636;font-size:14px;line-height:1.9;">به مناسبت ثبت‌نامت، این هدیه یه‌بارمصرف رو دریافت کن:</p>' +
+          '<div style="display:flex;gap:10px;margin-bottom:16px;">' +
+            '<div style="flex:1;background:#fff3d6;border-radius:14px;padding:12px 6px;"><div style="font-size:22px;">💰</div><div style="color:#7e1c1c;font-weight:700;font-size:14px;">' + fmt(CASH) + '</div><div style="color:#8a6a4a;font-size:12px;margin-top:2px;">پول</div></div>' +
+            '<div style="flex:1;background:#fff3d6;border-radius:14px;padding:12px 6px;"><div style="font-size:22px;">🪙</div><div style="color:#7e1c1c;font-weight:700;font-size:14px;">' + fmt(COINS) + '</div><div style="color:#8a6a4a;font-size:12px;margin-top:2px;">سکه</div></div>' +
+          '</div>' +
+          '<button id="welcome-gift-claim" style="width:100%;padding:13px;border:0;border-radius:14px;background:linear-gradient(135deg,#a62626,#7e1c1c);color:#fff;font-size:16px;font-weight:700;font-family:inherit;cursor:pointer;">دریافت هدیه</button>' +
+          '<button id="welcome-gift-later" style="width:100%;margin-top:8px;padding:9px;border:0;border-radius:12px;background:transparent;color:#8a6a4a;font-size:13px;font-family:inherit;cursor:pointer;">بعداً</button>' +
+          '<div id="welcome-gift-msg" style="min-height:18px;margin-top:8px;font-size:13px;color:#a62626;"></div>' +
+          '</div>';
+        document.body.appendChild(ov);
+        var msg = document.getElementById('welcome-gift-msg');
+        document.getElementById('welcome-gift-later').onclick = function () { hiddenThisSession = true; ov.remove(); shown = false; };
+        document.getElementById('welcome-gift-claim').onclick = function () {
+          if (busy) return;
+          busy = true;
+          var btn = this; btn.disabled = true; btn.style.opacity = '.65'; btn.textContent = 'در حال دریافت...';
+          msg.textContent = '';
+          fetch('/api/game/welcome-gift/claim', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' })
+            .then(function (r) { return r.json().then(function (j) { return { status: r.status, data: j }; }); })
+            .then(function (res) {
+              if (res.status === 200 && res.data && res.data.ok) {
+                btn.textContent = 'هدیه دریافت شد ✅';
+                msg.style.color = '#1f7a3d';
+                msg.textContent = 'به حسابت اضافه شد. صفحه در حال بروزرسانی است...';
+                setTimeout(function () { location.reload(); }, 3200);
+              } else {
+                busy = false;
+                if (res.data && res.data.code === 'ALREADY_CLAIMED') {
+                  btn.textContent = 'قبلاً دریافت شده';
+                  msg.textContent = 'این هدیه را قبلاً گرفته‌ای.';
+                  setTimeout(function () { location.reload(); }, 1500);
+                } else {
+                  btn.disabled = false; btn.style.opacity = '1'; btn.textContent = 'دریافت هدیه';
+                  msg.textContent = (res.data && res.data.error) || 'خطا در دریافت هدیه. دوباره تلاش کن.';
+                }
+              }
+            })
+            .catch(function () {
+              busy = false; btn.disabled = false; btn.style.opacity = '1'; btn.textContent = 'دریافت هدیه';
+              msg.textContent = 'ارتباط با سرور برقرار نشد. دوباره تلاش کن.';
+            });
+        };
+      }
+      function check() {
+        if (window.__CHANNEL_GATE_OPEN) return;
+        if (checking || shown || hiddenThisSession || !token() || busy) return;
+        checking = true;
+        fetch('/api/game/welcome-gift')
+          .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+          .then(function (d) { checking = false; if (d && d.available && token() && !hiddenThisSession) showModal(); })
+          .catch(function () { checking = false; });
+      }
+      setInterval(check, 1800);
+      setTimeout(check, 900);
+      window.addEventListener('storage', function (e) { if (e.key === 'divarcar_jwt_v1') { setTimeout(check, 500); } });
+    })();
+    </script>
+
+    <script>
+    (function () {
+      var KEY = 'ustacar_race_opponent';
+      var mode = 'bot';
+      try { mode = localStorage.getItem(KEY) === 'online' ? 'online' : 'bot'; } catch (e) {}
+      window.__RACE_OPPONENT_MODE = mode;
+      function paint() {
+        var el = document.getElementById('race-opponent-choice');
+        if (!el) return;
+        var bs = el.querySelectorAll('button[data-race-mode]');
+        for (var i = 0; i < bs.length; i++) {
+          var on = bs[i].getAttribute('data-race-mode') === mode;
+          bs[i].style.background = on ? (mode === 'online' ? '#166534' : '#1f1a16') : '#fff';
+          bs[i].style.color = on ? '#fff' : '#5b4636';
+          bs[i].style.borderColor = on ? (mode === 'online' ? '#166534' : '#1f1a16') : '#e4d7c8';
+        }
+        var note = el.querySelector('[data-race-note]');
+        if (note) {
+          var txt = mode === 'online' ? 'به بازیکن واقعی آنلاین وصل می‌شی؛ چند ثانیه ممکنه طول بکشه.' : 'حریف تمرینی با هوش مصنوعی بازی می‌کنه.';
+          if (note.textContent !== txt) note.textContent = txt;
+        }
+      }
+      function setMode(m) {
+        mode = m === 'online' ? 'online' : 'bot';
+        window.__RACE_OPPONENT_MODE = mode;
+        try { localStorage.setItem(KEY, mode); } catch (e) {}
+        paint();
+      }
+      function findTitle() {
+        var hs = document.querySelectorAll('h2');
+        for (var i = 0; i < hs.length; i++) {
+          if ((hs[i].textContent || '').trim() === 'پیست مسابقات دِرگ') return hs[i];
+        }
+        return null;
+      }
+      function ensure() {
+        var title = findTitle();
+        var el = document.getElementById('race-opponent-choice');
+        if (!title) { if (el) el.remove(); return; }
+        if (el) { paint(); return; }
+        var sec = title.closest('section');
+        if (!sec || !sec.parentNode) return;
+        el = document.createElement('div');
+        el.id = 'race-opponent-choice';
+        el.style.cssText = 'margin:0 0 12px;padding:10px;border:1px solid #e4d7c8;border-radius:16px;background:#fffaf2;direction:rtl;font-family:Vazirmatn,system-ui,sans-serif;';
+        el.innerHTML = '<div style="font-size:12px;font-weight:800;color:#5b4636;margin-bottom:7px;">حریف مسابقه رو انتخاب کن:</div>' +
+          '<div style="display:flex;gap:8px;">' +
+            '<button type="button" data-race-mode="bot" style="flex:1;min-height:42px;border:1.5px solid #e4d7c8;border-radius:12px;font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;">🤖 حریف ربات</button>' +
+            '<button type="button" data-race-mode="online" style="flex:1;min-height:42px;border:1.5px solid #e4d7c8;border-radius:12px;font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;">👤 بازیکن آنلاین</button>' +
+          '</div>' +
+          '<div data-race-note style="margin-top:7px;font-size:11px;line-height:1.7;color:#85786e;"></div>';
+        sec.parentNode.insertBefore(el, sec);
+        var bs = el.querySelectorAll('button[data-race-mode]');
+        for (var i = 0; i < bs.length; i++) {
+          bs[i].onclick = function () { setMode(this.getAttribute('data-race-mode')); };
+        }
+        paint();
+      }
+      var _skipClick = false;
+      function closeChoice() {
+        var m = document.getElementById('race-opponent-modal');
+        if (m) m.remove();
+      }
+      function askOpponent(raceBtn) {
+        closeChoice();
+        var ov = document.createElement('div');
+        ov.id = 'race-opponent-modal';
+        ov.style.cssText = 'position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;background:rgba(20,10,10,.62);padding:18px;direction:rtl;font-family:Vazirmatn,system-ui,sans-serif;';
+        ov.innerHTML = '<div style="width:min(94vw,380px);background:#fffaf2;border:2px solid #e2b04a;border-radius:22px;padding:22px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.35);">' +
+          '<div style="font-size:38px;line-height:1;margin-bottom:8px;">🏁</div>' +
+          '<h2 style="margin:0 0 6px;color:#7e1c1c;font-size:20px;">حریف این مسابقه رو انتخاب کن</h2>' +
+          '<p style="margin:0 0 16px;color:#5b4636;font-size:13px;line-height:1.9;">می‌خوای با ربات بزنی یا با بازیکن واقعی آنلاین؟</p>' +
+          '<button type="button" id="race-pick-bot" style="width:100%;min-height:50px;margin-bottom:10px;border:0;border-radius:14px;background:#1f1a16;color:#fff;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;">🤖 مسابقه با ربات</button>' +
+          '<button type="button" id="race-pick-online" style="width:100%;min-height:50px;border:0;border-radius:14px;background:#166534;color:#fff;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;">👤 مسابقه با بازیکن آنلاین</button>' +
+          '<div style="margin-top:10px;font-size:11px;color:#85786e;line-height:1.7;">برای آنلاین باید چند ثانیه منتظر حریف واقعی بمونی.</div>' +
+          '<button type="button" id="race-pick-cancel" style="width:100%;margin-top:8px;min-height:40px;border:0;border-radius:12px;background:transparent;color:#8a6a4a;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;">انصراف</button>' +
+          '</div>';
+        document.body.appendChild(ov);
+        function choose(m) {
+          setMode(m);
+          closeChoice();
+          _skipClick = true;
+          try { raceBtn.click(); } finally { _skipClick = false; }
+        }
+        document.getElementById('race-pick-bot').onclick = function () { choose('bot'); };
+        document.getElementById('race-pick-online').onclick = function () { choose('online'); };
+        document.getElementById('race-pick-cancel').onclick = closeChoice;
+        ov.addEventListener('click', function (e) { if (e.target === ov) closeChoice(); });
+      }
+      document.addEventListener('click', function (e) {
+        if (_skipClick) return;
+        var btn = e.target && e.target.closest ? e.target.closest('button') : null;
+        if (!btn || btn.disabled) return;
+        var txt = (btn.innerText || btn.textContent || '').trim();
+        if (txt.indexOf('ورود به مسابقه') !== 0) return;
+        if (document.getElementById('race-opponent-modal')) return;
+        e.preventDefault();
+        e.stopPropagation();
+        e.stopImmediatePropagation();
+        askOpponent(btn);
+      }, true);
+      var _t = null;
+      function schedule() { if (_t) return; _t = setTimeout(function () { _t = null; ensure(); }, 80); }
+      setInterval(ensure, 700);
+      try { new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
+      setTimeout(ensure, 500);
+    })();
+    </script>
+
+    <script>
+    (function () {
+      var CHANNEL_URL = 'https://t.me/+QW-X5EObB_g2YjU0';
+      var shown = false, clicked = false;
+      function token() { try { return localStorage.getItem('divarcar_jwt_v1'); } catch (e) { return null; } }
+      function uid() { try { return localStorage.getItem('ustacar_uid_v1') || 'me'; } catch (e) { return 'me'; } }
+      function flagKey() { return 'ustacar_channel_gate_v2_' + uid(); }
+      function joined() { try { return localStorage.getItem(flagKey()) === '1'; } catch (e) { return false; } }
+      function removeGate() {
+        var old = document.getElementById('channel-join-gate');
+        if (old) old.remove();
+        window.__CHANNEL_GATE_OPEN = false;
+        shown = false;
+      }
+      function showGate() {
+        if (shown || document.getElementById('channel-join-gate')) return;
+        shown = true;
+        window.__CHANNEL_GATE_OPEN = true;
+        clicked = false;
+        var ov = document.createElement('div');
+        ov.id = 'channel-join-gate';
+        ov.style.cssText = 'position:fixed;inset:0;z-index:2147483500;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#2b0505,#630311 55%,#1a0404);padding:18px;direction:rtl;font-family:Vazirmatn,system-ui,sans-serif;overflow-y:auto;';
+        ov.innerHTML = '<div style="width:min(94vw,410px);background:#fffaf2;border:2px solid #e2b04a;border-radius:24px;padding:24px 20px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.45);">' +
+          '<div style="width:78px;height:78px;margin:0 auto 12px;border-radius:22px;background:linear-gradient(135deg,#a62626,#7e1c1c);display:flex;align-items:center;justify-content:center;font-size:38px;color:#fff;font-weight:900;">R</div>' +
+          '<h2 style="margin:0 0 10px;color:#7e1c1c;font-size:21px;line-height:1.6;">🎮 Rift Mod</h2>' +
+          '<p style="margin:0 0 8px;color:#4a3a2e;font-size:14px;line-height:2;">این بازی توسط چنل <b>Riftmod</b> بازسازی و مود شده.</p>' +
+          '<p style="margin:0 0 18px;color:#4a3a2e;font-size:14px;line-height:2;">برای دریافت بازی‌های مود و آپدیت‌های جدید عضو کانال بشید.</p>' +
+          '<div style="width:100%;box-sizing:border-box;margin-bottom:14px;padding:14px 12px;border-radius:15px;background:#eef7ff;border:1.5px solid #bfe0f5;direction:ltr;"><div style="font-size:11px;color:#5a7a90;font-family:Vazirmatn,system-ui,sans-serif;margin-bottom:4px;direction:rtl;">آیدی کانال تلگرام</div><div id="channel-id-text" style="font-size:20px;font-weight:900;color:#1682b8;letter-spacing:.3px;-webkit-user-select:all;user-select:all;">@Rift_Mod</div></div>' +
+          '<button type="button" id="channel-joined-btn" style="width:100%;min-height:50px;border:0;border-radius:15px;background:#166534;color:#fff;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;">✅ عضو هستم، ادامه</button>' +
+          '<div id="channel-join-note" style="margin-top:10px;font-size:11px;color:#8a6a4a;line-height:1.8;">با آیدی بالا کانال رو توی تلگرام پیدا کن و عضو شو، بعد ادامه بده.</div>' +
+          '</div>';
+        document.body.appendChild(ov);
+        var okBtn = document.getElementById('channel-joined-btn');
+        okBtn.onclick = function () {
+          try { localStorage.setItem(flagKey(), '1'); } catch (e) {}
+          removeGate();
+        };
+      }
+      function checkGate() {
+        if (!token()) { if (document.getElementById('channel-join-gate')) removeGate(); return; }
+        if (joined()) { if (document.getElementById('channel-join-gate')) removeGate(); return; }
+        if (!shown) showGate();
+      }
+      setInterval(checkGate, 600);
+      setTimeout(checkGate, 800);
+    })();
+    </script>
+  </body>
+</html>

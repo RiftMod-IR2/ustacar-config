@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <circle cx="128" cy="128" r="122" fill="#16181c" stroke="#090a0c" stroke-width="4"/>
+  <circle cx="128" cy="128" r="106" fill="none" stroke="#2c3038" stroke-width="5" stroke-dasharray="12 8"/>
+  <circle cx="128" cy="128" r="82" fill="#23272f"/>
+  <circle cx="128" cy="128" r="64" fill="#64748b" opacity="0.55"/>
+  <path d="M 170,96 A 52,52 0 0 1 174,154 L 154,148 A 36,36 0 0 0 152,106 Z" fill="#dc2626"/>
+  <g transform="rotate(0 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g><g transform="rotate(36 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g><g transform="rotate(72 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g><g transform="rotate(108 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g><g transform="rotate(144 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g><g transform="rotate(180 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g><g transform="rotate(216 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g><g transform="rotate(252 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g><g transform="rotate(288 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g><g transform="rotate(324 128 128)">
+        <line x1="128" y1="128" x2="112" y2="56" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+        <line x1="128" y1="128" x2="144" y2="56" stroke="#ca8a04" stroke-width="6" stroke-linecap="round"/>
+      </g>
+  <circle cx="128" cy="128" r="82" fill="none" stroke="#f8fafc" stroke-width="9"/>
+  <circle cx="128" cy="128" r="24" fill="#b45309" stroke="#e2e8f0" stroke-width="3"/>
+  <circle cx="128" cy="112" r="3" fill="#f8fafc"/>
+  <circle cx="143" cy="123" r="3" fill="#f8fafc"/>
+  <circle cx="137" cy="140" r="3" fill="#f8fafc"/>
+  <circle cx="119" cy="140" r="3" fill="#f8fafc"/>
+  <circle cx="113" cy="123" r="3" fill="#f8fafc"/>
+  <circle cx="128" cy="128" r="8" fill="#111827"/>
+</svg>
